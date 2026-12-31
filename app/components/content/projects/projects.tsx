@@ -93,7 +93,9 @@ export default function PROJECTS() {
               cursor-pointer text-white font-semibold
               hover:bg-[#059669] hover:scale-105
               transition-all duration-300 shadow-lg shadow-emerald-500/20"
-                  onClick={() => openLink("https://memobox-beta.vercel.app/")}
+                  onClick={() =>
+                    openLink("https://blog-project-idk.vercel.app/")
+                  }
                 >
                   <p className="flex items-center gap-2">
                     Project-IDX
@@ -130,7 +132,7 @@ export default function PROJECTS() {
               cursor-pointer text-white font-semibold
               hover:bg-[#059669] hover:scale-105
               transition-all duration-300 shadow-lg shadow-emerald-500/20"
-                  onClick={() => openLink("https://memobox-beta.vercel.app/")}
+                  onClick={() => openLink("https://abstract-blog.vercel.app/")}
                 >
                   <p className="flex items-center gap-2">
                     Abstract
@@ -169,7 +171,11 @@ export default function PROJECTS() {
               cursor-pointer text-white font-semibold
               hover:bg-[#059669] hover:scale-105
               transition-all duration-300 shadow-lg shadow-emerald-500/20"
-                  onClick={() => openLink("https://memobox-beta.vercel.app/")}
+                  onClick={() =>
+                    openLink(
+                      "https://ismaelhtmljs.github.io/Astro-blog-simple/",
+                    )
+                  }
                 >
                   <p className="flex items-center gap-2">
                     Astro Blog
