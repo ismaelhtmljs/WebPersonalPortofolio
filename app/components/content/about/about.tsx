@@ -110,11 +110,7 @@ export default function ABOUTME() {
                           <p>HTML</p>
                         </div>
                         <div>
-                          <p className="text-[#FACC15]">
-                            Intermedio{" "}
-                            <span className="spanSkillsResponsive">-</span>{" "}
-                            Avanzado
-                          </p>
+                          <p className="text-[#FACC15]">Avanzado</p>
                         </div>
                       </div>
                     </div>
@@ -127,7 +123,9 @@ export default function ABOUTME() {
                           <p>CSS</p>
                         </div>
                         <div>
-                          <p className="text-[#FACC15]">Intermedio</p>
+                          <p className="text-[#FACC15]">
+                            Intermedio - Avanzado
+                          </p>
                         </div>
                       </div>
                     </div>
