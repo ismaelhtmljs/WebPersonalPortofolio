@@ -65,7 +65,11 @@ export default function HOME() {
               cursor-pointer text-white font-semibold
               hover:bg-[#059669] hover:scale-105
               transition-all duration-300 shadow-lg shadow-emerald-500/20"
-                  onClick={() => OpenRepo("")}
+                  onClick={() =>
+                    OpenRepo(
+                      "https://github.com/ismaelhtmljs/WebPersonalPortofolio",
+                    )
+                  }
                 >
                   <p className="flex items-center gap-2">
                     Repositorio
