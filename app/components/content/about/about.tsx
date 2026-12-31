@@ -238,7 +238,7 @@ export default function ABOUTME() {
                   <>
                     <div className="flex items-center gap-2 border border-[#7DD3FC]/30 p-2.5 rounded-xl hover:cursor-default">
                       <div>
-                        <FaGithub className="text-[45px] text-black" />
+                        <FaGithub className="text-[45px] text-black drop-shadow-[0_0_1px_#fff] drop-shadow-[0_0_4px_rgba(255,255,255,0.35)]" />
                       </div>
                       <div className="flex flex-col">
                         <div>
@@ -253,7 +253,7 @@ export default function ABOUTME() {
                     </div>
                     <div className="flex items-center gap-2 border border-[#7DD3FC]/30 p-2.5 rounded-xl hover:cursor-default">
                       <div>
-                        <IoLogoVercel className="text-[45px] text-black" />
+                        <IoLogoVercel className="text-[45px] text-black drop-shadow-[0_0_1px_#fff] drop-shadow-[0_0_4px_rgba(255,255,255,0.35)]" />
                       </div>
                       <div className="flex flex-col">
                         <div>
