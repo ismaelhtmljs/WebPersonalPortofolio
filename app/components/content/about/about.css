@@ -1,0 +1,83 @@
+.ConteinerResponsive {
+  @media only screen and (min-width: 238px) and (max-width: 369px) {
+    padding: 10px;
+  }
+
+  @media only screen and (min-width: 360px) and (max-width: 424px) {
+    padding: 10px;
+  }
+
+  @media only screen and (min-width: 425px) and (max-width: 480px) {
+    padding: 10px;
+  }
+}
+
+.ConteinerTextResponsive {
+  @media only screen and (min-width: 238px) and (max-width: 369px) {
+    width: auto;
+  }
+
+  @media only screen and (min-width: 360px) and (max-width: 424px) {
+    width: auto;
+  }
+
+  @media only screen and (min-width: 425px) and (max-width: 480px) {
+    width: auto;
+  }
+
+  @media only screen and (min-width: 479px) and (max-width: 750px) {
+    width: auto;
+  }
+
+  @media only screen and (min-width: 750px) and (max-width: 768px) {
+    width: auto;
+  }
+}
+
+.ConteinerSkillsResponsive {
+  @media only screen and (min-width: 238px) and (max-width: 369px) {
+    width: auto;
+    padding: 0px;
+  }
+
+  @media only screen and (min-width: 360px) and (max-width: 424px) {
+    width: auto;
+  }
+
+  @media only screen and (min-width: 425px) and (max-width: 480px) {
+    width: auto;
+  }
+}
+
+.buttonSkillsResponsive {
+  @media only screen and (min-width: 238px) and (max-width: 369px) {
+    height: fit-content;
+    padding: 9px;
+  }
+}
+
+.TextSkillsButtonResponsive {
+  @media only screen and (min-width: 238px) and (max-width: 369px) {
+    padding: 0px;
+  }
+}
+
+.gridSkillsResponive {
+  @media only screen and (min-width: 238px) and (max-width: 369px) {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+  }
+
+  @media only screen and (min-width: 360px) and (max-width: 424px) {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+  }
+
+  @media only screen and (min-width: 425px) and (max-width: 480px) {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+  }
+}
