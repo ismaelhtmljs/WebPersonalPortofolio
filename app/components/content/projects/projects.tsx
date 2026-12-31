@@ -8,7 +8,7 @@ import PortofolioAntiguo from "@/public/portofolioAntiguo.png";
 import Militar from "@/public/Militar.png";
 import Pyshell from "@/public/pyshell.png";
 import DebugCsharp from "@/public/DebugCsharp.png";
-import DebugCplusplus from "@/public/DebugC++.png";
+import DebugCpp from "@/public/DebugCpp.png";
 import "./projects.css";
 
 export default function PROJECTS() {
@@ -230,7 +230,7 @@ export default function PROJECTS() {
           <div className="p-5 bg-[#1E293B] rounded-2xl border border-slate-700/60 flex flex-col gap-5 h-fit">
             <div className="flex justify-center">
               <Image
-                src={DebugCplusplus}
+                src={DebugCpp}
                 alt=""
                 width={500}
                 height={300}
