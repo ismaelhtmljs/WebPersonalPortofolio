@@ -138,7 +138,7 @@ export default function ABOUTME() {
                           <p>JavaScript</p>
                         </div>
                         <div className="text-[#FACC15]">
-                          <p>Básico - Intermedio</p>
+                          <p>Intermedio</p>
                         </div>
                       </div>
                     </div>
@@ -164,7 +164,7 @@ export default function ABOUTME() {
                           <p>React JS</p>
                         </div>
                         <div>
-                          <p className="text-[#FACC15]">Básico - Intermedio</p>
+                          <p className="text-[#FACC15]">Intermedio</p>
                         </div>
                       </div>
                     </div>
@@ -177,7 +177,7 @@ export default function ABOUTME() {
                           <p>TypeScript</p>
                         </div>
                         <div>
-                          <p className="text-[#FACC15]">Básico - Intermedio</p>
+                          <p className="text-[#FACC15]">Intermedio</p>
                         </div>
                       </div>
                     </div>
@@ -216,7 +216,7 @@ export default function ABOUTME() {
                           <p>PHP</p>
                         </div>
                         <div>
-                          <p className="text-[#FACC15]">Básico - Intermedio</p>
+                          <p className="text-[#FACC15]">Intermedio</p>
                         </div>
                       </div>
                     </div>
