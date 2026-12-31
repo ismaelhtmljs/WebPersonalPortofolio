@@ -39,7 +39,7 @@ export default function ABOUTME() {
               ¡Hola a todos! Me llamo Ismael Guerrero.
             </p>
             <p className="font-medium md:text-xl">
-              Comencé a estudiar programación por cuenta propia a los 8 años.
+              Comencé a estudiar programación por cuenta propia a los 10 años.
               Durante mi trayectoria he pasado por distintas etapas de
               aprendizaje y estancamiento, pero poco a poco fui construyendo mis
               propias bases y desarrollando proyectos, desde ideas sencillas

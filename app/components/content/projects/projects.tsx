@@ -364,7 +364,7 @@ export default function PROJECTS() {
             <div className="flex flex-col gap-2.5">
               <div>
                 <p>
-                  Mi primer videojuego shooter en 2D, desarrollado en 2018
+                  Mi primer videojuego shooter en 2D, desarrollado en 2021
                   utilizando programación visual por bloques. Un proyecto que
                   marcó mis primeros pasos en la creación de videojuegos.
                   Actualmente se encuentra desactualizado y puede presentar
