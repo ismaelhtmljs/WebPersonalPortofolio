@@ -4,6 +4,11 @@ import Image from "next/image";
 import ProjectIXD from "@/public/ProjectIDX.png";
 import Abstract from "@/public/abstract.png";
 import Astro from "@/public/Astro.png";
+import PortofolioAntiguo from "@/public/portofolioAntiguo.png";
+import Militar from "@/public/Militar.png";
+import Pyshell from "@/public/pyshell.png";
+import DebugCsharp from "@/public/DebugCsharp.png";
+import DebugCplusplus from "@/public/DebugC++.png";
 import "./projects.css";
 
 export default function PROJECTS() {
@@ -28,7 +33,7 @@ export default function PROJECTS() {
       {/*  */}
       <div className="p-5">
         <div className="grid grid-cols-2 gap-5 max-w-5xl mx-auto GridProjectsResponsive">
-          <div className="p-5 bg-[#1E293B] rounded-2xl border border-slate-700/60 flex flex-col gap-5">
+          <div className="p-5 bg-[#1E293B] rounded-2xl border border-slate-700/60 flex flex-col gap-5 h-fit">
             <div className="flex justify-center">
               <Image
                 src={MemoBox}
@@ -66,7 +71,7 @@ export default function PROJECTS() {
             </div>
           </div>
           {/*  */}
-          <div className="p-5 bg-[#1E293B] rounded-2xl border border-slate-700/60 flex flex-col gap-5">
+          <div className="p-5 bg-[#1E293B] rounded-2xl border border-slate-700/60 flex flex-col gap-5 h-fit">
             <div className="flex justify-center">
               <Image
                 src={ProjectIXD}
@@ -105,7 +110,7 @@ export default function PROJECTS() {
               </div>
             </div>
           </div>
-          <div className="p-5 bg-[#1E293B] rounded-2xl border border-slate-700/60 flex flex-col gap-5">
+          <div className="p-5 bg-[#1E293B] rounded-2xl border border-slate-700/60 flex flex-col gap-5 h-fit">
             <div className="flex justify-center">
               <Image
                 src={Abstract}
@@ -142,7 +147,127 @@ export default function PROJECTS() {
               </div>
             </div>
           </div>
-          <div className="p-5 bg-[#1E293B] rounded-2xl border border-slate-700/60 flex flex-col gap-5">
+          <div className="p-5 bg-[#1E293B] rounded-2xl border border-slate-700/60 flex flex-col gap-5 h-fit">
+            <div className="flex justify-center">
+              <Image
+                src={Pyshell}
+                alt=""
+                width={500}
+                height={300}
+                className="w-full h-auto rounded-xl"
+              />
+            </div>
+            <div className="text-center">
+              <p>Pyshell</p>
+            </div>
+            <div className="flex flex-col gap-2.5">
+              <div>
+                <p>
+                  Terminal personalizada desarrollada en Python para facilitar
+                  tareas comunes de programación, como crear y explorar carpetas
+                  de proyectos. Diseñada para agilizar el flujo de trabajo
+                  mediante comandos y atajos propios.
+                </p>
+              </div>
+              <div className="flex justify-center">
+                <div
+                  className="p-3.5 bg-[#10B981] w-fit rounded-xl 
+              cursor-pointer text-white font-semibold
+              hover:bg-[#059669] hover:scale-105
+              transition-all duration-300 shadow-lg shadow-emerald-500/20"
+                  onClick={() =>
+                    openLink("https://github.com/ismaelhtmljs/Pyshell")
+                  }
+                >
+                  <p className="flex items-center gap-2">
+                    Pyshell
+                    <span>↗</span>
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div className="p-5 bg-[#1E293B] rounded-2xl border border-slate-700/60 flex flex-col gap-5 h-fit">
+            <div className="flex justify-center">
+              <Image
+                src={DebugCsharp}
+                alt=""
+                width={500}
+                height={300}
+                className="w-full h-auto rounded-xl"
+              />
+            </div>
+            <div className="text-center">
+              <p>Debug Run Csharp</p>
+            </div>
+            <div className="flex flex-col gap-2.5">
+              <div>
+                <p>
+                  Terminal personalizada desarrollada en C# para facilitar la
+                  creación y gestión de proyectos .NET, como aplicaciones de
+                  consola, Windows Forms y Web API. También permite explorar y
+                  navegar por el sistema mediante comandos propios.
+                </p>
+              </div>
+              <div className="flex justify-center">
+                <div
+                  className="p-3.5 bg-[#10B981] w-fit rounded-xl 
+              cursor-pointer text-white font-semibold
+              hover:bg-[#059669] hover:scale-105
+              transition-all duration-300 shadow-lg shadow-emerald-500/20"
+                  onClick={() =>
+                    openLink("https://github.com/ismaelhtmljs/Debug-Run-Csharp")
+                  }
+                >
+                  <p className="flex items-center gap-2">
+                    Debug Run Csharp
+                    <span>↗</span>
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div className="p-5 bg-[#1E293B] rounded-2xl border border-slate-700/60 flex flex-col gap-5 h-fit">
+            <div className="flex justify-center">
+              <Image
+                src={DebugCplusplus}
+                alt=""
+                width={500}
+                height={300}
+                className="w-full h-auto rounded-xl"
+              />
+            </div>
+            <div className="text-center">
+              <p>Debug Run C++</p>
+            </div>
+            <div className="flex flex-col gap-2.5">
+              <div>
+                <p>
+                  Terminal personalizada desarrollada en C++ para crear
+                  proyectos, navegar por el sistema y compilar y ejecutar
+                  archivos C++. Diseñada para agilizar tareas comunes durante el
+                  desarrollo.
+                </p>
+              </div>
+              <div className="flex justify-center">
+                <div
+                  className="p-3.5 bg-[#10B981] w-fit rounded-xl 
+              cursor-pointer text-white font-semibold
+              hover:bg-[#059669] hover:scale-105
+              transition-all duration-300 shadow-lg shadow-emerald-500/20"
+                  onClick={() =>
+                    openLink("https://github.com/ismaelhtmljs/Debug-run-cpp")
+                  }
+                >
+                  <p className="flex items-center gap-2">
+                    Debug Run C++
+                    <span>↗</span>
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div className="p-5 bg-[#1E293B] rounded-2xl border border-slate-700/60 flex flex-col gap-5 h-fit">
             <div className="flex justify-center">
               <Image
                 src={Astro}
@@ -179,6 +304,85 @@ export default function PROJECTS() {
                 >
                   <p className="flex items-center gap-2">
                     Astro Blog
+                    <span>↗</span>
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div className="p-5 bg-[#1E293B] rounded-2xl border border-slate-700/60 flex flex-col gap-5 h-fit">
+            <div className="flex justify-center">
+              <Image
+                src={PortofolioAntiguo}
+                alt=""
+                width={500}
+                height={300}
+                className="w-full h-auto rounded-xl"
+              />
+            </div>
+            <div className="text-center">
+              <p>Portofolio antiguo</p>
+            </div>
+            <div className="flex flex-col gap-2.5">
+              <div>
+                <p>
+                  Mi primer portafolio web, desarrollado con conocimientos
+                  básicos de programación. Un proyecto que representa mis
+                  primeros pasos en el desarrollo web y el inicio de mi
+                  experiencia creando proyectos propios.
+                </p>
+              </div>
+              <div className="flex justify-center">
+                <div
+                  className="p-3.5 bg-[#10B981] w-fit rounded-xl 
+              cursor-pointer text-white font-semibold
+              hover:bg-[#059669] hover:scale-105
+              transition-all duration-300 shadow-lg shadow-emerald-500/20"
+                  onClick={() => openLink("https://ismaelhtmljs.github.io/")}
+                >
+                  <p className="flex items-center gap-2">
+                    Portofolio antiguo
+                    <span>↗</span>
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div className="p-5 bg-[#1E293B] rounded-2xl border border-slate-700/60 flex flex-col gap-5 h-fit">
+            <div className="flex justify-center">
+              <Image
+                src={Militar}
+                alt=""
+                width={500}
+                height={300}
+                className="w-full h-auto rounded-xl"
+              />
+            </div>
+            <div className="text-center">
+              <p>Militar vs Zombie</p>
+            </div>
+            <div className="flex flex-col gap-2.5">
+              <div>
+                <p>
+                  Mi primer videojuego shooter en 2D, desarrollado en 2018
+                  utilizando programación visual por bloques. Un proyecto que
+                  marcó mis primeros pasos en la creación de videojuegos.
+                  Actualmente se encuentra desactualizado y puede presentar
+                  algunos errores.
+                </p>
+              </div>
+              <div className="flex justify-center">
+                <div
+                  className="p-3.5 bg-[#10B981] w-fit rounded-xl 
+              cursor-pointer text-white font-semibold
+              hover:bg-[#059669] hover:scale-105
+              transition-all duration-300 shadow-lg shadow-emerald-500/20"
+                  onClick={() =>
+                    openLink("https://ismael123890.itch.io/militar")
+                  }
+                >
+                  <p className="flex items-center gap-2">
+                    Militar vs Zombie
                     <span>↗</span>
                   </p>
                 </div>
