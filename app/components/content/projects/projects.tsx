@@ -244,8 +244,8 @@ export default function PROJECTS() {
               <div>
                 <p>
                   Terminal personalizada desarrollada en C++ para crear
-                  proyectos, navegar por el sistema, compilar y ejecutar
-                  archivos C++. Diseñada para agilizar tareas comunes durante el
+                  proyectos, navegar por el sistemacompilar y ejecutar archivos
+                  C++. Diseñada para agilizar tareas comunes durante el
                   desarrollo.
                 </p>
               </div>
