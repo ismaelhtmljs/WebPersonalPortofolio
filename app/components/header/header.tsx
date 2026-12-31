@@ -47,7 +47,7 @@ export default function HEADER() {
                   href="/projects"
                   className={`hover:text-green-500 ${IsActive("/projects")}`}
                 >
-                  Projects
+                  Project
                 </a>
               </li>
             </div>
