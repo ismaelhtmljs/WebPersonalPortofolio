@@ -1,5 +1,6 @@
 "use client";
 import { useEffect, useRef } from "react";
+import Link from "next/link";
 import Typed from "typed.js";
 
 export default function HOME() {
@@ -53,10 +54,10 @@ export default function HOME() {
               hover:bg-[#059669] hover:scale-105
               transition-all duration-300 shadow-lg shadow-emerald-500/20"
                 >
-                  <p className="flex items-center gap-2">
+                  <Link href="/projects" className="flex items-center gap-2">
                     Projects
                     <span>↗</span>
-                  </p>
+                  </Link>
                 </div>
               </div>
               <div>

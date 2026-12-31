@@ -1,0 +1,26 @@
+.GridProjectsResponsive {
+  @media only screen and (min-width: 238px) and (max-width: 369px) {
+    display: flex;
+    flex-direction: column;
+  }
+
+  @media only screen and (min-width: 360px) and (max-width: 424px) {
+    display: flex;
+    flex-direction: column;
+  }
+
+  @media only screen and (min-width: 425px) and (max-width: 480px) {
+    display: flex;
+    flex-direction: column;
+  }
+
+  @media only screen and (min-width: 479px) and (max-width: 750px) {
+    display: flex;
+    flex-direction: column;
+  }
+
+  @media only screen and (min-width: 750px) and (max-width: 768px) {
+    display: flex;
+    flex-direction: column;
+  }
+}
